@@ -1,0 +1,61 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-bg: #f3f3f1;
+  --color-surface: #ffffff;
+
+  --color-ink: #14161b;
+  --color-body: #4b4f57;
+  --color-muted: #8a8f99;
+
+  --color-blue: #2563eb;
+  --color-blue-hover: #1d4ed8;
+  --color-blue-ink: #1f5fd0;
+  --color-navy: #1f4f9c;
+  --color-navy-hover: #183f7e;
+  --color-badge: #4f8df0;
+
+  --color-brandred: #e23b3b;
+  --color-brandgreen: #35c45f;
+  --color-star: #f5a623;
+
+  --color-line: #ececec;
+  --color-line-soft: #e7e9ee;
+  --color-softblue: #eaf1fb;
+  --color-chip: #f3f4f6;
+
+  --font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica,
+    Arial, sans-serif;
+
+  --shadow-card: 0 1px 2px rgba(16, 24, 40, 0.04),
+    0 8px 24px rgba(16, 24, 40, 0.05);
+  --shadow-modal: 0 24px 60px rgba(16, 24, 40, 0.22);
+
+  --animate-pop: pop 0.25s ease;
+
+  @keyframes pop {
+    from {
+      opacity: 0;
+      transform: scale(0.92);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    margin: 0;
+    background: var(--color-bg);
+    color: var(--color-body);
+    font-family: var(--font-sans);
+  }
+}
